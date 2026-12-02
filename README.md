@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Emmanuel Valenciano 👋</h1>
+<h1 align="center">Hi, I'm Emmanuel Valenciano </h1>
 <h3 align="center">Software & AI Engineer · Computer Science graduate (Honors), Universidad de Costa Rica</h3>
 
 <p align="center">
@@ -9,15 +9,15 @@
 
 ---
 
-### 🧑‍💻 About me
+###  About me
 
-- 🎓 B.Sc. in Computer Science from the **University of Costa Rica** (2026, with honors).
-- 🤖 Currently working as an **AI Engineer intern**: RAG systems, REST APIs and workflow automation.
-- 🖥️ Previously ran **IT and servers for a university health office**. I built internal tools that staff still use every day, including a pharmacy labelling system and a server admin panel.
-- 🔬 Research on **computer vision**: apparent-age estimation from face images (ResNet-50 vs. ConvNeXt, fine-tuned on a Costa Rican longitudinal ageing study).
-- 🌱 Next up: a master's degree in 2027.
+-  B.Sc. in Computer Science from the **University of Costa Rica** (2026, with honors).
+-  Currently working as an **AI Engineer intern**: RAG systems, REST APIs and workflow automation.
+-  Previously ran **IT and servers for a university health office**. I built internal tools that staff still use every day, including a pharmacy labelling system and a server admin panel.
+-  Research on **computer vision**: apparent-age estimation from face images (ResNet-50 vs. ConvNeXt, fine-tuned on a Costa Rican longitudinal ageing study).
+-  Next up: a master's degree in 2027.
 
-### 🛠️ Tech I use
+###  Tech I use
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,django,pytorch,ts,react,nodejs,express,cpp,linux,docker,postgres,sqlite,aws,gcp,git&perline=8" alt="Skills"/>
@@ -25,7 +25,7 @@
 
 **Also:** RAG / vector search (Pinecone), LLM APIs, n8n & Workato automation, Vite, Tailwind, CMake, pytest.
 
-### 🚀 Featured projects
+###  Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -37,7 +37,7 @@
 | [**contract-to-pay-agent**](https://github.com/EJW1001001/contract-to-pay-agent) | Case study: an LLM agent that checks invoices against contracts and routes them to auto-resolution, human approval or investigation. | LLM agents · low-code automation |
 | [**Personal-Web**](https://github.com/EJW1001001/Personal-Web) | My personal site, with a 3D Game of Life and a multiplayer Pac-Man backed by a C++ engine. | React · TypeScript · Node · C++ |
 
-### 📊 GitHub stats
+###  GitHub stats
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=EJW1001001&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
