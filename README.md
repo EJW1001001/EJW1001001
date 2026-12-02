@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Emmanuel Valenciano </h1>
-<h3 align="center">Software & AI Engineer · Computer Science graduate (Honors), Universidad de Costa Rica</h3>
+<h3 align="center">Computer Scientist  & AI Engineer · graduate from Universidad de Costa Rica</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/emmanuel-valenciano-96069529a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:emmanuel.j.valenciano@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:emmajose251112@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/San%20José,%20Costa%20Rica-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
 
